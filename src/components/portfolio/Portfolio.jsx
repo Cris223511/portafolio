@@ -43,8 +43,7 @@ const Portfolio = () => {
 
   const filteredProjects = projectsData
     .filter(project => {
-      const matchesSearch = project.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
-        project.description.toLowerCase().includes(searchTerm.toLowerCase());
+      const matchesSearch = project.title.toLowerCase().includes(searchTerm.toLowerCase());
 
       const matchesTech = selectedTechs.length === 0 ||
         selectedTechs.some(tech =>
