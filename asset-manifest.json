@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/portafolio/static/css/main.f605b0ea.css",
-    "main.js": "/portafolio/static/js/main.82e73f48.js",
+    "main.js": "/portafolio/static/js/main.bc9e84c4.js",
     "static/media/logo-template.ai": "/portafolio/static/media/logo-template.7e2b6e88055acc4de082.ai",
     "static/media/subproyect_2_9.png": "/portafolio/static/media/subproyect_2_9.0a47d451b8fdbf348d8f.png",
     "static/media/subproyect_12_8.png": "/portafolio/static/media/subproyect_12_8.533b8edd711b01b3e9f2.png",
@@ -586,6 +586,6 @@
   },
   "entrypoints": [
     "static/css/main.f605b0ea.css",
-    "static/js/main.82e73f48.js"
+    "static/js/main.bc9e84c4.js"
   ]
 }
